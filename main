@@ -1,0 +1,112 @@
+//Encoder
+#pragma once
+
+#include <string>
+#include <iostream>
+
+class Encoder {
+protected:
+    std::string name;
+    virtual std::string encode(char c) const = 0;
+
+public:
+    virtual ~Encoder() = default;
+
+    void display(const std::string& input) const {
+        std::string result;
+        for (char c : input) {
+            result += encode(c);
+        }
+        std::cout << result << '\n';
+    }
+
+    Encoder(const std::string& name) : name(name) {}
+    Encoder(const Encoder& other) : name(other.name) {}
+    Encoder(Encoder&& other) noexcept : name(std::move(other.name)) {}
+};
+//upper encoder
+#pragma once
+
+#include "encoder.h"
+#include <cctype>
+
+class UpperEncoder : public Encoder {
+private:
+    std::string encode(char c) const override {
+        if (std::islower(static_cast<unsigned char>(c))) {
+            return std::string(1, std::toupper(static_cast<unsigned char>(c)));
+        }
+        return std::string(1, c);
+    }
+
+public:
+    UpperEncoder() : Encoder("Upper") {}
+};
+//nato encoder
+#pragma once
+
+#include "encoder.h"
+#include <map>
+#include <cctype>
+
+class NatoEncoder : public Encoder {
+private:
+    std::string encode(char c) const override {
+        static const std::map<char, std::string> codeMap = {
+            {'a', "Alpha"}, {'b', "Bravo"},   {'c', "Charlie"}, {'d', "Delta"},
+            {'e', "Echo"},  {'f', "Foxtrot"}, {'g', "Golf"},    {'h', "Hotel"},
+            {'i', "India"}, {'j', "Juliett"}, {'k', "Kilo"},    {'l', "Lima"},
+            {'m', "Mike"},  {'n', "November"},{'o', "Oscar"},   {'p', "Papa"},
+            {'q', "Quebec"},{'r', "Romeo"},   {'s', "Sierra"},  {'t', "Tango"},
+            {'u', "Uniform"},{'v', "Victor"}, {'w', "Whiskey"}, {'x', "Xray"},
+            {'y', "Yankee"},{'z', "Zulu"}
+        };
+        char lower = std::tolower(static_cast<unsigned char>(c));
+        auto it = codeMap.find(lower);
+        if (it != codeMap.end()) {
+            return it->second;
+        }
+        return std::string(1, c);
+    }
+
+public:
+    NatoEncoder() : Encoder("NATO") {}
+};
+//encoder factory
+#pragma once
+
+#include "encoder.h"
+#include "upper_encoder.h"
+#include "nato_encoder.h"
+#include <memory>
+#include <string>
+
+class EncoderFactory {
+public:
+    static std::unique_ptr<Encoder> create(const std::string& name) {
+        if (name == "LowerUpperEncoder") {
+            return std::make_unique<UpperEncoder>();
+        } else if (name == "NATOEncoder") {
+            return std::make_unique<NatoEncoder>();
+        }
+        return nullptr;
+    }
+};
+//main
+#include <iostream>
+#include <memory>
+#include "encoder_factory.h"
+
+int main() {
+    auto encoder1 = EncoderFactory::create("LowerUpperEncoder");
+    if (encoder1) {
+        encoder1->display("hello world");
+    }
+
+    auto encoder2 = EncoderFactory::create("NATOEncoder");
+    if (encoder2) {
+        encoder2->display("abc");
+    }
+
+    return 0;
+}
