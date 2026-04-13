@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Pliki źródłowe">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Pliki nagłówkowe">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Pliki zasobów">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Pliki nagłówkowe\Methods">
+      <UniqueIdentifier>{47e41a34-6e7b-42d2-ba94-08d3c98061c5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Pliki źródłowe\Methods">
+      <UniqueIdentifier>{6ca41f68-d454-4213-a099-17106aed8b37}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="SimpleOptimizationMain.cpp">
+      <Filter>Pliki źródłowe</Filter>
+    </ClCompile>
+    <ClCompile Include="Stopwatch.cpp">
+      <Filter>Pliki źródłowe</Filter>
+    </ClCompile>
+    <ClCompile Include="Global.cpp">
+      <Filter>Pliki źródłowe</Filter>
+    </ClCompile>
+    <ClCompile Include="Methods\ReduceOperationPower.cpp">
+      <Filter>Pliki źródłowe\Methods</Filter>
+    </ClCompile>
+    <ClCompile Include="Methods\RemoveInvariants.cpp">
+      <Filter>Pliki źródłowe\Methods</Filter>
+    </ClCompile>
+    <ClCompile Include="Methods\LoopSplit.cpp">
+      <Filter>Pliki źródłowe\Methods</Filter>
+    </ClCompile>
+    <ClCompile Include="Methods\LoopJoin.cpp">
+      <Filter>Pliki źródłowe\Methods</Filter>
+    </ClCompile>
+    <ClCompile Include="Methods\ReorganizeLoops.cpp">
+      <Filter>Pliki źródłowe\Methods</Filter>
+    </ClCompile>
+    <ClCompile Include="InstrukcjeWarunkowe.cpp">
+      <Filter>Pliki źródłowe\Methods</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Stopwatch.h">
+      <Filter>Pliki nagłówkowe</Filter>
+    </ClInclude>
+    <ClInclude Include="Global.h">
+      <Filter>Pliki nagłówkowe</Filter>
+    </ClInclude>
+    <ClInclude Include="Methods\ReduceOperationPower.h">
+      <Filter>Pliki nagłówkowe\Methods</Filter>
+    </ClInclude>
+    <ClInclude Include="Methods\RemoveInvariants.h">
+      <Filter>Pliki nagłówkowe\Methods</Filter>
+    </ClInclude>
+    <ClInclude Include="Methods\LoopJoinSplitCommon.h">
+      <Filter>Pliki nagłówkowe\Methods</Filter>
+    </ClInclude>
+    <ClInclude Include="Methods\LoopSplit.h">
+      <Filter>Pliki nagłówkowe\Methods</Filter>
+    </ClInclude>
+    <ClInclude Include="Methods\LoopJoin.h">
+      <Filter>Pliki nagłówkowe\Methods</Filter>
+    </ClInclude>
+    <ClInclude Include="Methods\ReorganizeLoops.h">
+      <Filter>Pliki nagłówkowe\Methods</Filter>
+    </ClInclude>
+    <ClInclude Include="InstrukcjeWarunkowe.h">
+      <Filter>Pliki nagłówkowe\Methods</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

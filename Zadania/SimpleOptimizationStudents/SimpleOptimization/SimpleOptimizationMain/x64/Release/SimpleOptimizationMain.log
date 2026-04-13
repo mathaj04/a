@@ -1,0 +1,13 @@
+﻿  LoopJoin.cpp
+  LoopSplit.cpp
+  ReduceOperationPower.cpp
+  RemoveInvariants.cpp
+  ReorganizeLoops.cpp
+  SimpleOptimizationMain.cpp
+  Stopwatch.cpp
+  Global.cpp
+  Generating code
+  Previous IPDB not found, fall back to full compilation.
+  All 48 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+  SimpleOptimizationMain.vcxproj -> C:\Users\SuperStudent-PL\Desktop\Zadania\SimpleOptimizationStudents\SimpleOptimization\x64\Release\SimpleOptimizationMain.exe
