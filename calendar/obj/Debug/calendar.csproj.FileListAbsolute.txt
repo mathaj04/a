@@ -1,0 +1,9 @@
+C:\Users\SuperStudent-PL\Downloads\lab3\calendar\bin\Debug\calendar.exe.config
+C:\Users\SuperStudent-PL\Downloads\lab3\calendar\bin\Debug\calendar.exe
+C:\Users\SuperStudent-PL\Downloads\lab3\calendar\bin\Debug\calendar.pdb
+C:\Users\SuperStudent-PL\Downloads\lab3\calendar\obj\Debug\calendar.csproj.AssemblyReference.cache
+C:\Users\SuperStudent-PL\Downloads\lab3\calendar\obj\Debug\calendar.Properties.Resources.resources
+C:\Users\SuperStudent-PL\Downloads\lab3\calendar\obj\Debug\calendar.csproj.GenerateResource.cache
+C:\Users\SuperStudent-PL\Downloads\lab3\calendar\obj\Debug\calendar.csproj.CoreCompileInputs.cache
+C:\Users\SuperStudent-PL\Downloads\lab3\calendar\obj\Debug\calendar.exe
+C:\Users\SuperStudent-PL\Downloads\lab3\calendar\obj\Debug\calendar.pdb
